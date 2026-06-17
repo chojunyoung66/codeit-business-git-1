@@ -23,7 +23,7 @@
   - git fetch origin master
   - 로컬 리포지토리에 origin/master 이름을 가진 트래킹 브랜치가 생성됩니다.
 
-- git clone [리모트리포지토리주소]
+- git clone [리모트리포지토리
   - 프로젝트 폴더를 생성한다.
   - git init
   - git remote add origin [리모트리포지토리주소]
