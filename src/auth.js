@@ -1,5 +1,1 @@
 // 인증 기능(게시판, 채팅 작동 적용 완료) 개발 완료
-asdbakshbdkahbsd
-ajbsd
-asdbakshbdkahbsdau
-ds
